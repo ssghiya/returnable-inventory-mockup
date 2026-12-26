@@ -1,0 +1,11 @@
+[
+  { "id": "return-central-store-l0", "loanId": "central-store-l0", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-central-store-l5", "loanId": "central-store-l5", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-central-store-l6", "loanId": "central-store-l6", "quantity": 1, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-mechanical-l0", "loanId": "mechanical-l0", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-mechanical-l5", "loanId": "mechanical-l5", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-mechanical-l6", "loanId": "mechanical-l6", "quantity": 1, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-museum-l0", "loanId": "museum-l0", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-museum-l5", "loanId": "museum-l5", "quantity": 2, "condition": "good", "date": "2026-12-23" },
+  { "id": "return-museum-l6", "loanId": "museum-l6", "quantity": 1, "condition": "good", "date": "2026-12-23" }
+]

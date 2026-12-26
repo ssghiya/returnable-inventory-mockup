@@ -1,0 +1,51 @@
+[
+  {
+    "id": "p1",
+    "code": "EMP_2380",
+    "name": "Ankit Maurya",
+    "homeDepartmentId": "mechanical",
+    "supervisor": "R. Sharma"
+  },
+  {
+    "id": "p2",
+    "code": "EMP_1952",
+    "name": "Ashish",
+    "homeDepartmentId": "central-store",
+    "supervisor": "R. Sharma"
+  },
+  {
+    "id": "p3",
+    "code": "EMP_0189",
+    "name": "Ranjeet",
+    "homeDepartmentId": "central-store",
+    "supervisor": "S. Kumar"
+  },
+  {
+    "id": "p4",
+    "code": "EMP_2553",
+    "name": "Rakesh",
+    "homeDepartmentId": "mechanical",
+    "supervisor": "S. Kumar"
+  },
+  {
+    "id": "p5",
+    "code": "EMP_0182",
+    "name": "NanheLal",
+    "homeDepartmentId": "museum",
+    "supervisor": "R. Sharma"
+  },
+  {
+    "id": "p6",
+    "code": "EMP_0654",
+    "name": "RamBabu",
+    "homeDepartmentId": "central-store",
+    "supervisor": "S. Kumar"
+  },
+  {
+    "id": "p-card-2495",
+    "code": "2495",
+    "name": "Card 2495 (Demo)",
+    "homeDepartmentId": "central-store",
+    "supervisor": ""
+  }
+]
